@@ -1,0 +1,22 @@
+1.1 - Provide the binary representation of 0xFA. (2 marks)
+F: 1111 A: 1010 hex rep is 11111010
+
+1.2 - Provide the base-10 symbol that represents 1001. (2 marks)
+0 * 9
+
+1.3 - Provide the hexadecimal representation for the following binaries: (6 marks)
+11000000 11011110
+10111110 11101111
+11110000 00001101
+
+1100 - C 0000 - 0 1101 - D 1110 - E
+
+= C0DE
+
+1011 - B 1110 - E 1110 - E 1111 - F
+
+= BEEF
+
+1111 - F 0000 - 0 0000 - 0 1101 - D
+
+=F00D
